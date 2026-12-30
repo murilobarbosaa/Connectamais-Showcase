@@ -1,4 +1,4 @@
-<a href="https://www.connectaplus.com.br"><img src="assets/hero-campus.webp" width="100%" alt="Connecta+, coming soon. A lit bridge at dawn between a city and a university campus, its middle span still forming out of light"></a>
+<a href="https://www.connectaplus.com.br"><img src="assets/hero-library.webp" width="100%" alt="Connecta+, coming soon. A lit bridge at dawn between a city and a university campus, its middle span still forming out of light"></a>
 
 <p align="center">
   <a href="https://www.connectaplus.com.br"><img src="assets/button-site.webp" height="44" alt="Visit the website"></a>&nbsp;
